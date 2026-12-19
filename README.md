@@ -35,3 +35,6 @@ The database contains: customers, invoices, purchased tracks, genres, albums, ar
 7. Which customers have not purchased recently?
 8. Which genres have high sales volume but relatively low revenue per unit?
 
+## KPI
+Mагазин получил общую выручку 2,328.60 за 412 заказов. Средний чек составил 5.65.
+
